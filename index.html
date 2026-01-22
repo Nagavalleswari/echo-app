@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Echo App</title>
+</head>
+<body>
+    <h2>Echo Web Application</h2>
+
+    <input type="text" id="inputText" placeholder="Enter something">
+    <button onclick="echoText()">Submit</button>
+
+    <p id="output"></p>
+
+    <script>
+        function echoText() {
+            const text = document.getElementById("inputText").value;
+            document.getElementById("output").innerText = "You entered: " + text;
+        }
+    </script>
+</body>
+</html>
